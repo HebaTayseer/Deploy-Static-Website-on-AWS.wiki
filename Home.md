@@ -19,3 +19,5 @@ Welcome to the Deploy-Static-Website-on-AWS wiki!
 * **Website in the web browser**
 
 ![5](https://user-images.githubusercontent.com/63527596/194982230-2d1999df-68d6-45bc-ade4-d72535f05706.PNG)
+
+website's URL : https://d1gil19mek1fmx.cloudfront.net/
